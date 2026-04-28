@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supermercado Russo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="logo-circle">
+        <img src="logo_placeholder.png" alt="Logo">
+      </div>
+      <div class="store-info">
+        <p class="store-addr">📍 Vysotnaya Street, Saint Petersburg, Russia, 197374</p>
+        <p class="store-contact">🛎️ support@gidevents.ru</p>
+        <p class="store-contact">📰 press@lakhta.center</p>
+      </div>
+
+      <!-- BLOCO DE USUÁRIO -->
+      <div class="user-box">
+        <span id="label-usuario" class="label-cliente">👤 Cliente</span>
+        <button id="btn-login"  type="button" class="btn-user btn-entrar">Entrar como ADM</button>
+        <button id="btn-logout" type="button" class="btn-user btn-sair">Sair do ADM</button>
+      </div>
+
+      <div class="promo-burst">
+        <div class="burst-inner"><span>SUPER<br>PROMO</span></div>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+      <div class="cart-icon">🛒 <span id="cart-badge">0</span></div>
+      <nav class="top-nav" id="top-nav"></nav>
+      <div class="content-area">
+        <div class="grid" id="product-grid"></div>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- ── OVERLAY COMPARTILHADO ── -->
+  <div class="overlay" id="login-overlay"></div>
+  <div class="overlay" id="adm-overlay"></div>
+
+  <!-- ── MODAL DE LOGIN ── -->
+  <div class="modal" id="login-modal">
+    <div class="modal-header">
+      <h2>🔐 Acesso ADM</h2>
+      <button id="login-fechar" type="button">✕</button>
+    </div>
+    <div class="modal-body">
+      <form id="login-form">
+        <label>Senha
+          <input type="password" id="login-senha" placeholder="Digite a senha" autocomplete="off">
+        </label>
+        <p id="login-erro" class="erro-msg">Senha incorreta.</p>
+        <button type="submit" class="btn-verde">Entrar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ── MODAL ADM ── -->
+  <div class="modal" id="adm-modal">
+    <div class="modal-header">
+      <h2>⚙️ Painel ADM</h2>
+      <button id="adm-fechar" type="button">✕</button>
+    </div>
+    <div class="modal-body">
+
+      <!-- Tela 1: lista -->
+      <div id="adm-tela-lista">
+        <button id="btn-ir-form" type="button" class="btn-verde">+ Novo item</button>
+        <div id="adm-lista"></div>
+      </div>
+
+      <!-- Tela 2: formulário -->
+      <div id="adm-tela-form">
+        <button id="btn-ir-lista" type="button" class="btn-cinza">← Voltar</button>
+        <h3>Novo item</h3>
+        <form id="adm-form">
+          <label>Seção      <select id="adm-secao"></select></label>
+          <label>Emoji      <input type="text"  id="adm-emoji" placeholder="ex: 🍋" maxlength="4"></label>
+          <label>Nome       <input type="text"  id="adm-nome"  placeholder="ex: Limão" required></label>
+          <label>Subtítulo  <input type="text"  id="adm-sub"   placeholder="ex: por kg" required></label>
+          <label>Preço      <input type="text"  id="adm-preco" placeholder="ex: R$3,99/KG" required></label>
+          <button type="submit" class="btn-verde">✔ Salvar</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

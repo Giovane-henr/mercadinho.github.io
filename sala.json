@@ -1,0 +1,258 @@
+[
+  {
+    "codigo": 1,
+    "nome": "Computador",
+    "classificacao": "Eletrônico",
+    "quantidade": 9,
+    "descricao": "Computadores Dell para alunos e professores",
+    "localizacao": "Mesas de alunos e professor"
+  },
+  {
+    "codigo": 2,
+    "nome": "Painel elétrico",
+    "classificacao": "Eletroeletrônico",
+    "quantidade": 8,
+    "descricao": "Painel para energizar equipamentos até 24V",
+    "localizacao": "Mesas dos alunos"
+  },
+  {
+    "codigo": 3,
+    "nome": "Monitores",
+    "classificacao": "Eletrônico",
+    "quantidade": 9,
+    "descricao": "Displays para computadores",
+    "localizacao": "Mesas dos alunos"
+  },
+  {
+    "codigo": 4,
+    "nome": "Banco de resistores",
+    "classificacao": "Eletrônico",
+    "quantidade": 8,
+    "descricao": "Painel eletrônico com resistores",
+    "localizacao": "L004"
+  },
+  {
+    "codigo": 5,
+    "nome": "Transformadores",
+    "classificacao": "Eletrônico",
+    "quantidade": 8,
+    "descricao": "Transformadores eletrônicos",
+    "localizacao": "L004 direita"
+  },
+  {
+    "codigo": 6,
+    "nome": "Autotransformador trifásico",
+    "classificacao": "Elétrico",
+    "quantidade": 5,
+    "descricao": "",
+    "localizacao": "L005"
+  },
+  {
+    "codigo": 7,
+    "nome": "Fonte de variação de tensão",
+    "classificacao": "Eletroeletrônico",
+    "quantidade": 8,
+    "descricao": "Fonte regulável",
+    "localizacao": "L003"
+  },
+  {
+    "codigo": 8,
+    "nome": "Multímetro",
+    "classificacao": "Eletrônico",
+    "quantidade": 8,
+    "descricao": "Medidor de tensão",
+    "localizacao": "L003 direita"
+  },
+  {
+    "codigo": 9,
+    "nome": "Motor trifásico azul",
+    "classificacao": "Elétrico",
+    "quantidade": 5,
+    "descricao": "Motor de três fases",
+    "localizacao": "L001"
+  },
+  {
+    "codigo": 10,
+    "nome": "Transformador de tomada",
+    "classificacao": "Elétrico",
+    "quantidade": 7,
+    "descricao": "Transformador 110/220V",
+    "localizacao": "L002 direita"
+  },
+  {
+    "codigo": 11,
+    "nome": "Fonte de tomada",
+    "classificacao": "Elétrico",
+    "quantidade": 1,
+    "descricao": "Fonte 110/220V",
+    "localizacao": "L002 direita"
+  },
+  {
+    "codigo": 12,
+    "nome": "Motor trifásico branco",
+    "classificacao": "Elétrico",
+    "quantidade": 1,
+    "descricao": "Motor de três fases",
+    "localizacao": "L001"
+  },
+  {
+    "codigo": 13,
+    "nome": "Gabinetes",
+    "classificacao": "Adorno",
+    "quantidade": 10,
+    "descricao": "Gabinetes de computador",
+    "localizacao": "L006"
+  },
+  {
+    "codigo": 14,
+    "nome": "Contator de alta tensão",
+    "classificacao": "Elétrico",
+    "quantidade": 10,
+    "descricao": "",
+    "localizacao": "Debaixo das bancadas"
+  },
+  {
+    "codigo": 15,
+    "nome": "Contator F422",
+    "classificacao": "Elétrico",
+    "quantidade": 1,
+    "descricao": "Contator até 660V / 10A",
+    "localizacao": "Debaixo das bancadas"
+  },
+  {
+    "codigo": 16,
+    "nome": "Contator CSD201",
+    "classificacao": "Elétrico",
+    "quantidade": 1,
+    "descricao": "Contator até 220V",
+    "localizacao": "Debaixo das bancadas"
+  },
+  {
+    "codigo": 17,
+    "nome": "Disjuntor monopolar",
+    "classificacao": "Elétrico",
+    "quantidade": 1,
+    "descricao": "Disjuntor de 1 polo",
+    "localizacao": "Debaixo das bancadas"
+  },
+  {
+    "codigo": 18,
+    "nome": "Disjuntor bipolar",
+    "classificacao": "Elétrico",
+    "quantidade": 2,
+    "descricao": "Disjuntor de 2 polos",
+    "localizacao": "Debaixo das bancadas"
+  },
+  {
+    "codigo": 19,
+    "nome": "Disjuntor motor",
+    "classificacao": "Eletrônico",
+    "quantidade": 1,
+    "descricao": "Disjuntor para motores",
+    "localizacao": "Debaixo das bancadas"
+  },
+  {
+    "codigo": 20,
+    "nome": "Fonte SPB 120/24",
+    "classificacao": "Eletrônico",
+    "quantidade": 1,
+    "descricao": "Fonte de 120V para 24V",
+    "localizacao": "Debaixo das bancadas"
+  },
+  {
+    "codigo": 21,
+    "nome": "Variador de tensão (alta capacidade)",
+    "classificacao": "Elétrico",
+    "quantidade": 1,
+    "descricao": "Variador robusto",
+    "localizacao": "L001"
+  },
+  {
+    "codigo": 22,
+    "nome": "Disjuntor tripolar",
+    "classificacao": "Elétrico",
+    "quantidade": 1,
+    "descricao": "Disjuntor de 3 polos",
+    "localizacao": "Armário (frente da sala)"
+  },
+  {
+    "codigo": 23,
+    "nome": "Terminal 2mm",
+    "classificacao": "Acessório",
+    "quantidade": 39,
+    "descricao": "Terminais metálicos",
+    "localizacao": "Caixa de acessórios"
+  },
+  {
+    "codigo": 24,
+    "nome": "CLP eletrônico",
+    "classificacao": "Eletrônico",
+    "quantidade": 1,
+    "descricao": "Controlador lógico programável",
+    "localizacao": "Debaixo das mesas"
+  },
+  {
+    "codigo": 26,
+    "nome": "Chave Philips",
+    "classificacao": "Acessório",
+    "quantidade": 4,
+    "descricao": "Chave de fenda Philips",
+    "localizacao": "Caixa de acessórios"
+  },
+  {
+    "codigo": 27,
+    "nome": "Fita de backup",
+    "classificacao": "Armazenamento",
+    "quantidade": 1,
+    "descricao": "Fita para demonstração",
+    "localizacao": "Caixa de acessórios"
+  },
+  {
+    "codigo": 28,
+    "nome": "Serra de mão",
+    "classificacao": "Acessório",
+    "quantidade": 1,
+    "descricao": "Serra manual dentada",
+    "localizacao": "Armário de acessórios"
+  },
+  {
+    "codigo": 29,
+    "nome": "Alicate de pressão",
+    "classificacao": "Acessório",
+    "quantidade": 1,
+    "descricao": "Alicate com trava",
+    "localizacao": "Armário de acessórios"
+  },
+  {
+    "codigo": 30,
+    "nome": "Cadeiras",
+    "classificacao": "Móveis",
+    "quantidade": 17,
+    "descricao": "Cadeiras da sala",
+    "localizacao": "Sala"
+  },
+  {
+    "codigo": 31,
+    "nome": "Fita métrica",
+    "classificacao": "Acessório",
+    "quantidade": 1,
+    "descricao": "Fita de 3 metros",
+    "localizacao": "Caixa de acessórios"
+  },
+  {
+    "codigo": 32,
+    "nome": "Lixa metálica",
+    "classificacao": "Acessório",
+    "quantidade": 1,
+    "descricao": "Lixa manual",
+    "localizacao": "Caixa de acessórios"
+  },
+  {
+    "codigo": 33,
+    "nome": "Projetor",
+    "classificacao": "Eletrônico",
+    "quantidade": 1,
+    "descricao": "Projetor da sala",
+    "localizacao": "Sala"
+  }
+]

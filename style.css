@@ -1,0 +1,148 @@
+:root {
+  --azul:    #1a3a5a;
+  --amarelo: #f5d800;
+  --verde:   #4caf50;
+  --vermelho:#e63946;
+  --branco:  #fff;
+  --cinza:   #f2f4f0;
+  --borda:   #dde3d8;
+  --leve:    #777;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Nunito', sans-serif; background: var(--cinza); }
+
+/* LAYOUT */
+.layout { display: flex; min-height: 100vh; }
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px; flex-shrink: 0;
+  background: var(--branco);
+  border-right: 6px solid var(--azul);
+  display: flex; flex-direction: column; align-items: center;
+  padding: 20px 14px;
+}
+
+.store-info { font-size: .75rem; color: #555; line-height: 1.7; text-align: center; margin-bottom: 16px; }
+.store-addr { font-weight: 700; color: var(--azul); }
+
+/* BLOCO USUÁRIO */
+.user-box {
+  width: 100%; padding: 10px;
+  background: var(--cinza); border: 1.5px solid var(--borda);
+  border-radius: 8px; display: flex; flex-direction: column;
+  align-items: center; gap: 8px;
+}
+#label-usuario { font-size: .82rem; font-weight: 700; }
+.label-cliente { color: var(--leve); }
+.label-adm     { color: var(--azul); }
+.btn-user {
+  width: 100%; padding: 6px; border: none; border-radius: 6px;
+  font-family: 'Nunito', sans-serif; font-size: .8rem; font-weight: 700; cursor: pointer;
+}
+.btn-entrar { background: var(--azul); color: var(--amarelo); }
+.btn-sair   { background: var(--vermelho); color: var(--branco); display: none; }
+
+/* PROMO */
+.promo-burst { margin-top: auto; padding-top: 18px; }
+.burst-inner {
+  width: 90px; height: 90px; background: var(--amarelo);
+  clip-path: polygon(50% 0%,56% 18%,73% 6%,70% 24%,89% 18%,81% 34%,100% 36%,88% 50%,100% 64%,81% 66%,89% 82%,70% 76%,73% 94%,56% 82%,50% 100%,44% 82%,27% 94%,30% 76%,11% 82%,19% 66%,0% 64%,12% 50%,0% 36%,19% 34%,11% 18%,30% 24%,27% 6%,44% 18%);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Fredoka One', cursive; font-size: .95rem;
+  text-align: center; color: var(--azul); transform: rotate(-8deg);
+}
+
+/* MAIN */
+.main { flex: 1; display: flex; flex-direction: column; }
+.cart-icon {
+  position: fixed; top: 10px; right: 14px;
+  background: var(--amarelo); border: 3px solid var(--azul);
+  border-radius: 20px; padding: 5px 14px; font-size: 1rem; font-weight: 800; z-index: 100;
+}
+
+/* NAV */
+.top-nav { background: var(--amarelo); border-bottom: 4px solid var(--azul); display: flex; flex-wrap: wrap; }
+.nav-tab {
+  padding: 12px 22px; border: none; background: transparent;
+  font-family: 'Fredoka One', cursive; font-size: .95rem;
+  color: var(--azul); cursor: pointer; border-right: 1px solid rgba(0,0,0,.1);
+}
+.nav-tab:hover  { background: rgba(0,0,0,.07); }
+.nav-tab.active { background: var(--azul); color: var(--amarelo); }
+.nav-tab--adm   { background: var(--azul); color: var(--amarelo); }
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 2px; background: var(--borda);
+  border: 2px solid var(--borda); margin: 14px; border-radius: 8px; overflow: hidden;
+}
+
+/* CARD */
+.card {
+  background: var(--branco); position: relative;
+  display: flex; flex-direction: column; align-items: center;
+  padding: 12px 10px 10px; min-height: 230px;
+}
+.card:hover { background: #f9fdf5; }
+.price-badge {
+  position: absolute; top: 8px; right: 8px;
+  width: 58px; height: 58px; background: var(--vermelho);
+  clip-path: polygon(50% 0%,56% 18%,73% 6%,70% 24%,89% 18%,81% 34%,100% 36%,88% 50%,100% 64%,81% 66%,89% 82%,70% 76%,73% 94%,56% 82%,50% 100%,44% 82%,27% 94%,30% 76%,11% 82%,19% 66%,0% 64%,12% 50%,0% 36%,19% 34%,11% 18%,30% 24%,27% 6%,44% 18%);
+  display: flex; align-items: center; justify-content: center;
+}
+.price-val { font-family: 'Fredoka One', cursive; font-size: .68rem; color: #ffec3d; text-align: center; line-height: 1.1; }
+.card-img  { font-size: 4rem; flex: 1; display: flex; align-items: center; }
+.card-footer { width: 100%; display: flex; align-items: flex-end; justify-content: space-between; gap: 6px; margin-top: auto; }
+.card-name { font-family: 'Fredoka One', cursive; font-size: .88rem; }
+.card-sub  { font-size: .7rem; color: var(--leve); margin-top: 2px; }
+.add-btn { width: 34px; height: 34px; border-radius: 50%; background: var(--verde); border: none; color: #fff; font-size: 1.3rem; font-weight: 900; cursor: pointer; flex-shrink: 0; }
+.add-btn:hover { background: #388e3c; }
+.card--add { border: 2px dashed var(--vermelho); background: #fff5f5; cursor: pointer; justify-content: center; }
+.card--add:hover { background: #ffe8e8; }
+.card--add .card-img { font-size: 2.8rem; }
+.is-inventory .price-badge { background: var(--azul); }
+.grid-msg { padding: 60px; text-align: center; color: var(--leve); }
+
+/* OVERLAY */
+.overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.5); z-index: 200; }
+
+/* MODAL */
+.modal {
+  display: none; position: fixed;
+  top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: 420px; max-width: 95vw; max-height: 85vh;
+  background: var(--branco); border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(0,0,0,.3); z-index: 300;
+  flex-direction: column; overflow: hidden;
+}
+.modal-header {
+  background: var(--azul); color: var(--branco);
+  padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; flex-shrink: 0;
+}
+.modal-header h2 { font-family: 'Fredoka One', cursive; font-size: 1.1rem; }
+.modal-header button { background: none; border: none; color: var(--branco); font-size: 1rem; cursor: pointer; padding: 2px 6px; border-radius: 4px; }
+.modal-header button:hover { background: rgba(255,255,255,.2); }
+.modal-body { padding: 16px; overflow-y: auto; flex: 1; }
+
+/* FORM */
+.modal-body label { display: flex; flex-direction: column; font-size: .78rem; font-weight: 700; color: #555; gap: 3px; margin-bottom: 10px; }
+.modal-body input, .modal-body select { border: 1.5px solid var(--borda); border-radius: 6px; padding: 7px 10px; font-family: 'Nunito', sans-serif; font-size: .88rem; outline: none; }
+.modal-body input:focus, .modal-body select:focus { border-color: var(--azul); }
+.erro-msg { color: var(--vermelho); font-size: .8rem; font-weight: 700; display: none; margin-bottom: 8px; }
+#adm-tela-form h3 { font-family: 'Fredoka One', cursive; color: var(--azul); margin-bottom: 12px; }
+
+/* BOTÕES */
+.btn-verde { background: var(--verde); color: #fff; border: none; border-radius: 6px; padding: 8px 16px; font-family: 'Nunito', sans-serif; font-weight: 700; cursor: pointer; margin-bottom: 12px; }
+.btn-verde:hover { background: #388e3c; }
+.btn-cinza { background: #e0e0e0; color: #444; border: none; border-radius: 6px; padding: 7px 14px; font-family: 'Nunito', sans-serif; font-weight: 700; cursor: pointer; margin-bottom: 12px; }
+.btn-cinza:hover { background: #ccc; }
+
+/* LISTA ADM */
+.adm-secao-titulo { font-family: 'Fredoka One', cursive; color: var(--azul); font-size: .88rem; border-bottom: 2px solid var(--amarelo); padding-bottom: 2px; margin: 10px 0 5px; }
+.adm-linha { display: flex; align-items: center; justify-content: space-between; padding: 5px 6px; border-radius: 4px; font-size: .82rem; gap: 6px; }
+.adm-linha:nth-child(odd) { background: #f5f7f3; }
+.adm-excluir { background: var(--vermelho); color: #fff; border: none; border-radius: 4px; padding: 3px 8px; font-size: .75rem; cursor: pointer; }
+.adm-excluir:hover { opacity: .85; }
